@@ -52,7 +52,7 @@ async function ejecutarAcceso(accion) {
   if (error) return avisar('cuenta-mensaje', traducirError(error));
   const exito = {
     ingresar: '',
-    registrar: 'Revisa tu correo y abre el enlace para confirmar la cuenta.',
+    registrar: 'Cuenta creada. Ya puedes iniciar sesi\u00f3n.',
   };
   avisar('cuenta-mensaje', exito[accion]);
   porId('clave').value = '';
