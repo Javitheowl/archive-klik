@@ -1,9 +1,8 @@
 {
-  "redirects": [
+  "rewrites": [
     {
       "source": "/",
-      "destination": "/Codigo/index.html",
-      "permanent": true
+      "destination": "/Codigo/index.html"
     }
   ]
 }
