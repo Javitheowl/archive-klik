@@ -1,0 +1,9 @@
+﻿{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/Codigo/index.html",
+      "permanent": true
+    }
+  ]
+}
